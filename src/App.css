@@ -1,38 +1,99 @@
-.App {
-  text-align: center;
+body {font-family:Century Gothic;background-color: #f4f6f8;margin: 0; padding: 0;}
+
+h1 {text-align: center;color: #004aad;}
+
+form {
+  width: 90%;
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+input[type="text"],
+input[type="name"],
+textarea {
+  width: 80%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+input[type="submit"] {
+  background-color: #004aad;
   color: white;
+  padding: 10px;
+  border: none;
+  font-size: 1rem;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
 }
 
-.App-link {
-  color: #61dafb;
+input[type="submit"]:hover {background-color: #0061e0;}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin: 20px auto;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+p {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 10px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  background-color: #ffffff;
+  border-left: 6px solid #004aad;
+  border-radius: 8px;
+}
+
+h2 {
+  text-align: center;
+  color: green;
+  margin-top: 20px;
+}
+
+.nav {
+  background-color: #004aad;
+  padding: 15px 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  position: sticky;
+  top: 0;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.nav a:hover {
+  background-color: #0061e0;
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    align-items: center;
   }
-  to {
-    transform: rotate(360deg);
+
+  .nav a {
+    margin: 5px 0;
   }
 }
+
+textarea{resize:none;}
